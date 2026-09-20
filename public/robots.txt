@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /
+
+# MediLens AI is an academic educational machine-learning project.
+# It is not a clinical medical diagnosis tool.
+

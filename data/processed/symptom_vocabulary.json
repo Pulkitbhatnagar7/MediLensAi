@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "itching",
+    "label": "Itching",
+    "normalized": "itching",
+    "aliases": [
+      "itching",
+      "skin itch",
+      "pruritus",
+      "itchy",
+      "itch"
+    ]
+  },
+  {
+    "id": "skin_rash",
+    "label": "Skin Rash",
+    "normalized": "skin rash",
+    "aliases": [
+      "skin rash",
+      "hives",
+      "rash",
+      "red spots",
+      "eruptions",
+      "skin_rash"
+    ]
+  },
+  {
+    "id": "nodal_skin_eruptions",
+    "label": "Nodal Skin Eruptions",
+    "normalized": "nodal skin eruptions",
+    "aliases": [
+      "nodal skin eruptions",
+      "nodal_skin_eruptions"
+    ]
+  },
+  {
+    "id": "continuous_sneezing",
+    "label": "Continuous Sneezing",
+    "normalized": "continuous sneezing",
+    "aliases": [
+      "sneezing",
+      "sternutation",
+      "frequent sneezing",
+      "continuous_sneezing",
+      "continuous sneezing"
+    ]
+  },
+  {
+    "id": "shivering",
+    "label": "Shivering",
+    "normalized": "shivering",
+    "aliases": [
+      "trembling from cold",
+      "shivering",
+      "shakes"
+    ]
+  },
+  {
+    "id": "chills",
+    "label": "Chills",
+    "normalized": "chills",
+    "aliases": [
+      "chills",
+      "rigors",
+      "feeling cold",
+      "cold chills"
+    ]
+  },
+  {
+    "id": "joint_pain",
+    "label": "Joint Pain",
+    "normalized": "joint pain",
+    "aliases": [
+      "joint pain",
+      "joint ache",
+      "arthralgia",
+      "joint_pain",
+      "aching joints"
+    ]
+  },
+  {
+    "id": "stomach_pain",
+    "label": "Stomach Pain",
+    "normalized": "stomach pain",
+    "aliases": [
+      "stomach ache",
+      "stomach pain",
+      "belly ache",
+      "stomach_pain",
+      "tummy ache",
+      "abdominal pain"
+    ]
+  },
+  {
+    "id": "acidity",
+    "label": "Acidity",
+    "normalized": "acidity",
+    "aliases": [
+      "gerd",
+      "acid reflux",
+      "indigestion",
+      "acidity",
+      "heartburn"
+    ]
+  },
+  {
+    "id": "ulcers_on_tongue",
+    "label": "Ulcers On Tongue",
+    "normalized": "ulcers on tongue",
+    "aliases": [
+      "canker sore",
+      "ulcers_on_tongue",
+      "ulcers on tongue",
+      "mouth ulcers",
+      "aphthous ulcer"
+    ]
+  },
+  {
+    "id": "muscle_wasting",
+    "label": "Muscle Wasting",
+    "normalized": "muscle wasting",
+    "aliases": [
+      "muscle wasting",
+      "muscle_wasting"
+    ]
+  },
+  {
+    "id": "vomiting",
+    "label": "Vomiting",
+    "normalized": "vomiting",
+    "aliases": [
+      "vomiting",
+      "being sick",
+      "emesis",
+      "puking",
+      "throwing up"
+    ]
+  },
+  {
+    "id": "burning_micturition",
+    "label": "Burning Micturition",
+    "normalized": "burning micturition",
+    "aliases": [
+      "dysuria",
+      "burning pee",
+      "burning_micturition",
+      "painful urination",
+      "burning micturition"
+    ]
+  },
+  {
+    "id": "spotting_ urination",
+    "label": "Spotting Urination",
+    "normalized": "spotting urination",
+    "aliases": [
+      "spotting_ urination",
+      "spotting urination"
+    ]
+  },
+  {
+    "id": "fatigue",
+    "label": "Fatigue",
+    "normalized": "fatigue",
+    "aliases": [
+      "low energy",
+      "lethargy",
+      "fatigue",
+      "exhaustion",
+      "tiredness"
+    ]
+  },
+  {
+    "id": "weight_gain",
+    "label": "Weight Gain",
+    "normalized": "weight gain",
+    "aliases": [
+      "weight gain",
+      "weight_gain"
+    ]
+  },
+  {
+    "id": "anxiety",
+    "label": "Anxiety",
+    "normalized": "anxiety",
+    "aliases": [
+      "anxiety"
+    ]
+  },
+  {
+    "id": "cold_hands_and_feets",
+    "label": "Cold Hands And Feets",
+    "normalized": "cold hands and feets",
+    "aliases": [
+      "cold hands and feets",
+      "cold_hands_and_feets"
+    ]
+  },
+  {
+    "id": "mood_swings",
+    "label": "Mood Swings",
+    "normalized": "mood swings",
+    "aliases": [
+      "mood swings",
+      "mood_swings"
+    ]
+  },
+  {
+    "id": "weight_loss",
+    "label": "Weight Loss",
+    "normalized": "weight loss",
+    "aliases": [
+      "losing weight",
+      "weight loss",
+      "weight_loss",
+      "unexplained weight loss"
+    ]
+  },
+  {
+    "id": "restlessness",
+    "label": "Restlessness",
+    "normalized": "restlessness",
+    "aliases": [
+      "restlessness",
+      "inability to rest",
+      "agitation"
+    ]
+  },
+  {
+    "id": "lethargy",
+    "label": "Lethargy",
+    "normalized": "lethargy",
+    "aliases": [
+      "extreme fatigue",
+      "drowsiness",
+      "lethargy",
+      "sluggishness"
+    ]
+  },
+  {
+    "id": "patches_in_throat",
+    "label": "Patches In Throat",
+    "normalized": "patches in throat",
+    "aliases": [
+      "patches_in_throat",
+      "patches in throat"
+    ]
+  },
+  {
+    "id": "irregular_sugar_level",
+    "label": "Irregular Sugar Level",
+    "normalized": "irregular sugar level",
+    "aliases": [
+      "irregular_sugar_level",
+      "irregular sugar level"
+    ]
+  },
+  {
+    "id": "cough",
+    "label": "Cough",
+    "normalized": "cough",
+    "aliases": [
+      "dry cough",
+      "tussis",
+      "persistent cough",
+      "coughing",
+      "cough"
+    ]
+  },
+  {
+    "id": "high_fever",
+    "label": "High Fever",
+    "normalized": "high fever",
+    "aliases": [
+      "high temperature",
+      "high_fever",
+      "severe fever",
+      "pyrexia",
+      "high fever"
+    ]
+  },
+  {
+    "id": "sunken_eyes",
+    "label": "Sunken Eyes",
+    "normalized": "sunken eyes",
+    "aliases": [
+      "sunken eyes",
+      "sunken_eyes"
+    ]
+  },
+  {
+    "id": "breathlessness",
+    "label": "Breathlessness",
+    "normalized": "breathlessness",
+    "aliases": [
+      "shortness of breath",
+      "difficulty breathing",
+      "breathlessness",
+      "dyspnea"
+    ]
+  },
+  {
+    "id": "sweating",
+    "label": "Sweating",
+    "normalized": "sweating",
+    "aliases": [
+      "diaphoresis",
+      "perspiration",
+      "excessive sweating",
+      "sweating"
+    ]
+  },
+  {
+    "id": "dehydration",
+    "label": "Dehydration",
+    "normalized": "dehydration",
+    "aliases": [
+      "dehydration"
+    ]
+  },
+  {
+    "id": "indigestion",
+    "label": "Indigestion",
+    "normalized": "indigestion",
+    "aliases": [
+      "indigestion"
+    ]
+  },
+  {
+    "id": "headache",
+    "label": "Headache",
+    "normalized": "headache",
+    "aliases": [
+      "migraine",
+      "cephalea",
+      "head pain",
+      "headache"
+    ]
+  },
+  {
+    "id": "yellowish_skin",
+    "label": "Yellowish Skin",
+    "normalized": "yellowish skin",
+    "aliases": [
+      "yellowish skin",
+      "jaundice",
+      "yellowish_skin",
+      "yellow skin",
+      "icterus"
+    ]
+  },
+  {
+    "id": "dark_urine",
+    "label": "Dark Urine",
+    "normalized": "dark urine",
+    "aliases": [
+      "dark urine",
+      "concentrated urine",
+      "dark_urine",
+      "brown urine"
+    ]
+  },
+  {
+    "id": "nausea",
+    "label": "Nausea",
+    "normalized": "nausea",
+    "aliases": [
+      "nausea",
+      "feeling sick",
+      "upset stomach",
+      "queasiness"
+    ]
+  },
+  {
+    "id": "loss_of_appetite",
+    "label": "Loss Of Appetite",
+    "normalized": "loss of appetite",
+    "aliases": [
+      "anorexia",
+      "loss_of_appetite",
+      "loss of appetite",
+      "not hungry",
+      "reduced appetite"
+    ]
+  },
+  {
+    "id": "pain_behind_the_eyes",
+    "label": "Pain Behind The Eyes",
+    "normalized": "pain behind the eyes",
+    "aliases": [
+      "pain behind the eyes",
+      "pain_behind_the_eyes"
+    ]
+  },
+  {
+    "id": "back_pain",
+    "label": "Back Pain",
+    "normalized": "back pain",
+    "aliases": [
+      "back pain",
+      "back_pain"
+    ]
+  },
+  {
+    "id": "constipation",
+    "label": "Constipation",
+    "normalized": "constipation",
+    "aliases": [
+      "constipation"
+    ]
+  },
+  {
+    "id": "abdominal_pain",
+    "label": "Abdominal Pain",
+    "normalized": "abdominal pain",
+    "aliases": [
+      "abdominal pain",
+      "abdominal_pain"
+    ]
+  },
+  {
+    "id": "diarrhoea",
+    "label": "Diarrhoea",
+    "normalized": "diarrhoea",
+    "aliases": [
+      "loose motions",
+      "diarrhoea",
+      "loose stools",
+      "diarrhea",
+      "watery stool"
+    ]
+  },
+  {
+    "id": "mild_fever",
+    "label": "Mild Fever",
+    "normalized": "mild fever",
+    "aliases": [
+      "low grade fever",
+      "mild_fever",
+      "slight fever",
+      "mild fever"
+    ]
+  },
+  {
+    "id": "yellow_urine",
+    "label": "Yellow Urine",
+    "normalized": "yellow urine",
+    "aliases": [
+      "yellow_urine",
+      "yellow urine"
+    ]
+  },
+  {
+    "id": "yellowing_of_eyes",
+    "label": "Yellowing Of Eyes",
+    "normalized": "yellowing of eyes",
+    "aliases": [
+      "yellowing of eyes",
+      "yellowing_of_eyes"
+    ]
+  },
+  {
+    "id": "acute_liver_failure",
+    "label": "Acute Liver Failure",
+    "normalized": "acute liver failure",
+    "aliases": [
+      "acute liver failure",
+      "acute_liver_failure"
+    ]
+  },
+  {
+    "id": "fluid_overload",
+    "label": "Fluid Overload",
+    "normalized": "fluid overload",
+    "aliases": [
+      "fluid_overload",
+      "fluid overload"
+    ]
+  },
+  {
+    "id": "swelling_of_stomach",
+    "label": "Swelling Of Stomach",
+    "normalized": "swelling of stomach",
+    "aliases": [
+      "swelling of stomach",
+      "swelling_of_stomach"
+    ]
+  },
+  {
+    "id": "swelled_lymph_nodes",
+    "label": "Swelled Lymph Nodes",
+    "normalized": "swelled lymph nodes",
+    "aliases": [
+      "swelled_lymph_nodes",
+      "swelled lymph nodes"
+    ]
+  },
+  {
+    "id": "malaise",
+    "label": "Malaise",
+    "normalized": "malaise",
+    "aliases": [
+      "malaise"
+    ]
+  },
+  {
+    "id": "blurred_and_distorted_vision",
+    "label": "Blurred And Distorted Vision",
+    "normalized": "blurred and distorted vision",
+    "aliases": [
+      "blurred and distorted vision",
+      "blurred_and_distorted_vision"
+    ]
+  },
+  {
+    "id": "phlegm",
+    "label": "Phlegm",
+    "normalized": "phlegm",
+    "aliases": [
+      "phlegm"
+    ]
+  },
+  {
+    "id": "throat_irritation",
+    "label": "Throat Irritation",
+    "normalized": "throat irritation",
+    "aliases": [
+      "throat irritation",
+      "throat_irritation"
+    ]
+  },
+  {
+    "id": "redness_of_eyes",
+    "label": "Redness Of Eyes",
+    "normalized": "redness of eyes",
+    "aliases": [
+      "redness_of_eyes",
+      "redness of eyes"
+    ]
+  },
+  {
+    "id": "sinus_pressure",
+    "label": "Sinus Pressure",
+    "normalized": "sinus pressure",
+    "aliases": [
+      "sinus_pressure",
+      "sinus pressure"
+    ]
+  },
+  {
+    "id": "runny_nose",
+    "label": "Runny Nose",
+    "normalized": "runny nose",
+    "aliases": [
+      "runny_nose",
+      "runny nose"
+    ]
+  },
+  {
+    "id": "congestion",
+    "label": "Congestion",
+    "normalized": "congestion",
+    "aliases": [
+      "congestion"
+    ]
+  },
+  {
+    "id": "chest_pain",
+    "label": "Chest Pain",
+    "normalized": "chest pain",
+    "aliases": [
+      "chest discomfort",
+      "chest tightness",
+      "chest pain",
+      "chest_pain",
+      "angina"
+    ]
+  },
+  {
+    "id": "weakness_in_limbs",
+    "label": "Weakness In Limbs",
+    "normalized": "weakness in limbs",
+    "aliases": [
+      "weakness_in_limbs",
+      "weakness in limbs"
+    ]
+  },
+  {
+    "id": "fast_heart_rate",
+    "label": "Fast Heart Rate",
+    "normalized": "fast heart rate",
+    "aliases": [
+      "fast heart rate",
+      "fast_heart_rate"
+    ]
+  },
+  {
+    "id": "pain_during_bowel_movements",
+    "label": "Pain During Bowel Movements",
+    "normalized": "pain during bowel movements",
+    "aliases": [
+      "pain during bowel movements",
+      "pain_during_bowel_movements"
+    ]
+  },
+  {
+    "id": "pain_in_anal_region",
+    "label": "Pain In Anal Region",
+    "normalized": "pain in anal region",
+    "aliases": [
+      "pain_in_anal_region",
+      "pain in anal region"
+    ]
+  },
+  {
+    "id": "bloody_stool",
+    "label": "Bloody Stool",
+    "normalized": "bloody stool",
+    "aliases": [
+      "bloody stool",
+      "bloody_stool"
+    ]
+  },
+  {
+    "id": "irritation_in_anus",
+    "label": "Irritation In Anus",
+    "normalized": "irritation in anus",
+    "aliases": [
+      "irritation in anus",
+      "irritation_in_anus"
+    ]
+  },
+  {
+    "id": "neck_pain",
+    "label": "Neck Pain",
+    "normalized": "neck pain",
+    "aliases": [
+      "neck_pain",
+      "neck pain"
+    ]
+  },
+  {
+    "id": "dizziness",
+    "label": "Dizziness",
+    "normalized": "dizziness",
+    "aliases": [
+      "lightheadedness",
+      "vertigo",
+      "giddiness",
+      "dizziness"
+    ]
+  },
+  {
+    "id": "cramps",
+    "label": "Cramps",
+    "normalized": "cramps",
+    "aliases": [
+      "cramps"
+    ]
+  },
+  {
+    "id": "bruising",
+    "label": "Bruising",
+    "normalized": "bruising",
+    "aliases": [
+      "bruising"
+    ]
+  },
+  {
+    "id": "obesity",
+    "label": "Obesity",
+    "normalized": "obesity",
+    "aliases": [
+      "obesity"
+    ]
+  },
+  {
+    "id": "swollen_legs",
+    "label": "Swollen Legs",
+    "normalized": "swollen legs",
+    "aliases": [
+      "swollen legs",
+      "swollen_legs"
+    ]
+  },
+  {
+    "id": "swollen_blood_vessels",
+    "label": "Swollen Blood Vessels",
+    "normalized": "swollen blood vessels",
+    "aliases": [
+      "swollen_blood_vessels",
+      "swollen blood vessels"
+    ]
+  },
+  {
+    "id": "puffy_face_and_eyes",
+    "label": "Puffy Face And Eyes",
+    "normalized": "puffy face and eyes",
+    "aliases": [
+      "puffy_face_and_eyes",
+      "puffy face and eyes"
+    ]
+  },
+  {
+    "id": "enlarged_thyroid",
+    "label": "Enlarged Thyroid",
+    "normalized": "enlarged thyroid",
+    "aliases": [
+      "enlarged thyroid",
+      "enlarged_thyroid"
+    ]
+  },
+  {
+    "id": "brittle_nails",
+    "label": "Brittle Nails",
+    "normalized": "brittle nails",
+    "aliases": [
+      "brittle nails",
+      "brittle_nails"
+    ]
+  },
+  {
+    "id": "swollen_extremeties",
+    "label": "Swollen Extremeties",
+    "normalized": "swollen extremeties",
+    "aliases": [
+      "swollen_extremeties",
+      "swollen extremeties"
+    ]
+  },
+  {
+    "id": "excessive_hunger",
+    "label": "Excessive Hunger",
+    "normalized": "excessive hunger",
+    "aliases": [
+      "excessive_hunger",
+      "excessive hunger"
+    ]
+  },
+  {
+    "id": "extra_marital_contacts",
+    "label": "Extra Marital Contacts",
+    "normalized": "extra marital contacts",
+    "aliases": [
+      "extra marital contacts",
+      "extra_marital_contacts"
+    ]
+  },
+  {
+    "id": "drying_and_tingling_lips",
+    "label": "Drying And Tingling Lips",
+    "normalized": "drying and tingling lips",
+    "aliases": [
+      "drying and tingling lips",
+      "drying_and_tingling_lips"
+    ]
+  },
+  {
+    "id": "slurred_speech",
+    "label": "Slurred Speech",
+    "normalized": "slurred speech",
+    "aliases": [
+      "slurred speech",
+      "slurred_speech"
+    ]
+  },
+  {
+    "id": "knee_pain",
+    "label": "Knee Pain",
+    "normalized": "knee pain",
+    "aliases": [
+      "knee_pain",
+      "knee pain"
+    ]
+  },
+  {
+    "id": "hip_joint_pain",
+    "label": "Hip Joint Pain",
+    "normalized": "hip joint pain",
+    "aliases": [
+      "hip joint pain",
+      "hip_joint_pain"
+    ]
+  },
+  {
+    "id": "muscle_weakness",
+    "label": "Muscle Weakness",
+    "normalized": "muscle weakness",
+    "aliases": [
+      "muscle_weakness",
+      "muscle weakness"
+    ]
+  },
+  {
+    "id": "stiff_neck",
+    "label": "Stiff Neck",
+    "normalized": "stiff neck",
+    "aliases": [
+      "stiff_neck",
+      "stiff neck"
+    ]
+  },
+  {
+    "id": "swelling_joints",
+    "label": "Swelling Joints",
+    "normalized": "swelling joints",
+    "aliases": [
+      "swelling joints",
+      "swelling_joints"
+    ]
+  },
+  {
+    "id": "movement_stiffness",
+    "label": "Movement Stiffness",
+    "normalized": "movement stiffness",
+    "aliases": [
+      "movement_stiffness",
+      "movement stiffness"
+    ]
+  },
+  {
+    "id": "spinning_movements",
+    "label": "Spinning Movements",
+    "normalized": "spinning movements",
+    "aliases": [
+      "spinning_movements",
+      "spinning movements"
+    ]
+  },
+  {
+    "id": "loss_of_balance",
+    "label": "Loss Of Balance",
+    "normalized": "loss of balance",
+    "aliases": [
+      "loss_of_balance",
+      "loss of balance"
+    ]
+  },
+  {
+    "id": "unsteadiness",
+    "label": "Unsteadiness",
+    "normalized": "unsteadiness",
+    "aliases": [
+      "unsteadiness"
+    ]
+  },
+  {
+    "id": "weakness_of_one_body_side",
+    "label": "Weakness Of One Body Side",
+    "normalized": "weakness of one body side",
+    "aliases": [
+      "weakness_of_one_body_side",
+      "weakness of one body side"
+    ]
+  },
+  {
+    "id": "loss_of_smell",
+    "label": "Loss Of Smell",
+    "normalized": "loss of smell",
+    "aliases": [
+      "loss of smell",
+      "loss_of_smell"
+    ]
+  },
+  {
+    "id": "bladder_discomfort",
+    "label": "Bladder Discomfort",
+    "normalized": "bladder discomfort",
+    "aliases": [
+      "bladder_discomfort",
+      "bladder discomfort"
+    ]
+  },
+  {
+    "id": "foul_smell_of urine",
+    "label": "Foul Smell Of Urine",
+    "normalized": "foul smell of urine",
+    "aliases": [
+      "foul smell of urine",
+      "foul_smell_of urine"
+    ]
+  },
+  {
+    "id": "continuous_feel_of_urine",
+    "label": "Continuous Feel Of Urine",
+    "normalized": "continuous feel of urine",
+    "aliases": [
+      "continuous feel of urine",
+      "continuous_feel_of_urine"
+    ]
+  },
+  {
+    "id": "passage_of_gases",
+    "label": "Passage Of Gases",
+    "normalized": "passage of gases",
+    "aliases": [
+      "passage_of_gases",
+      "passage of gases"
+    ]
+  },
+  {
+    "id": "internal_itching",
+    "label": "Internal Itching",
+    "normalized": "internal itching",
+    "aliases": [
+      "internal itching",
+      "internal_itching"
+    ]
+  },
+  {
+    "id": "toxic_look_(typhos)",
+    "label": "Toxic Look (Typhos)",
+    "normalized": "toxic look (typhos)",
+    "aliases": [
+      "toxic look (typhos)",
+      "toxic_look_(typhos)"
+    ]
+  },
+  {
+    "id": "depression",
+    "label": "Depression",
+    "normalized": "depression",
+    "aliases": [
+      "depression"
+    ]
+  },
+  {
+    "id": "irritability",
+    "label": "Irritability",
+    "normalized": "irritability",
+    "aliases": [
+      "irritability"
+    ]
+  },
+  {
+    "id": "muscle_pain",
+    "label": "Muscle Pain",
+    "normalized": "muscle pain",
+    "aliases": [
+      "body ache",
+      "myalgia",
+      "muscle pain",
+      "muscle soreness",
+      "muscle_pain"
+    ]
+  },
+  {
+    "id": "altered_sensorium",
+    "label": "Altered Sensorium",
+    "normalized": "altered sensorium",
+    "aliases": [
+      "altered sensorium",
+      "altered_sensorium"
+    ]
+  },
+  {
+    "id": "red_spots_over_body",
+    "label": "Red Spots Over Body",
+    "normalized": "red spots over body",
+    "aliases": [
+      "red_spots_over_body",
+      "red spots over body"
+    ]
+  },
+  {
+    "id": "belly_pain",
+    "label": "Belly Pain",
+    "normalized": "belly pain",
+    "aliases": [
+      "belly pain",
+      "belly_pain"
+    ]
+  },
+  {
+    "id": "abnormal_menstruation",
+    "label": "Abnormal Menstruation",
+    "normalized": "abnormal menstruation",
+    "aliases": [
+      "abnormal menstruation",
+      "abnormal_menstruation"
+    ]
+  },
+  {
+    "id": "dischromic _patches",
+    "label": "Dischromic Patches",
+    "normalized": "dischromic patches",
+    "aliases": [
+      "dischromic _patches",
+      "dischromic patches"
+    ]
+  },
+  {
+    "id": "watering_from_eyes",
+    "label": "Watering From Eyes",
+    "normalized": "watering from eyes",
+    "aliases": [
+      "watering from eyes",
+      "watering_from_eyes"
+    ]
+  },
+  {
+    "id": "increased_appetite",
+    "label": "Increased Appetite",
+    "normalized": "increased appetite",
+    "aliases": [
+      "increased appetite",
+      "increased_appetite"
+    ]
+  },
+  {
+    "id": "polyuria",
+    "label": "Polyuria",
+    "normalized": "polyuria",
+    "aliases": [
+      "polyuria"
+    ]
+  },
+  {
+    "id": "family_history",
+    "label": "Family History",
+    "normalized": "family history",
+    "aliases": [
+      "family history",
+      "family_history"
+    ]
+  },
+  {
+    "id": "mucoid_sputum",
+    "label": "Mucoid Sputum",
+    "normalized": "mucoid sputum",
+    "aliases": [
+      "mucoid sputum",
+      "mucoid_sputum"
+    ]
+  },
+  {
+    "id": "rusty_sputum",
+    "label": "Rusty Sputum",
+    "normalized": "rusty sputum",
+    "aliases": [
+      "rusty_sputum",
+      "rusty sputum"
+    ]
+  },
+  {
+    "id": "lack_of_concentration",
+    "label": "Lack Of Concentration",
+    "normalized": "lack of concentration",
+    "aliases": [
+      "lack of concentration",
+      "lack_of_concentration"
+    ]
+  },
+  {
+    "id": "visual_disturbances",
+    "label": "Visual Disturbances",
+    "normalized": "visual disturbances",
+    "aliases": [
+      "visual disturbances",
+      "visual_disturbances"
+    ]
+  },
+  {
+    "id": "receiving_blood_transfusion",
+    "label": "Receiving Blood Transfusion",
+    "normalized": "receiving blood transfusion",
+    "aliases": [
+      "receiving_blood_transfusion",
+      "receiving blood transfusion"
+    ]
+  },
+  {
+    "id": "receiving_unsterile_injections",
+    "label": "Receiving Unsterile Injections",
+    "normalized": "receiving unsterile injections",
+    "aliases": [
+      "receiving_unsterile_injections",
+      "receiving unsterile injections"
+    ]
+  },
+  {
+    "id": "coma",
+    "label": "Coma",
+    "normalized": "coma",
+    "aliases": [
+      "coma"
+    ]
+  },
+  {
+    "id": "stomach_bleeding",
+    "label": "Stomach Bleeding",
+    "normalized": "stomach bleeding",
+    "aliases": [
+      "stomach_bleeding",
+      "stomach bleeding"
+    ]
+  },
+  {
+    "id": "distention_of_abdomen",
+    "label": "Distention Of Abdomen",
+    "normalized": "distention of abdomen",
+    "aliases": [
+      "distention of abdomen",
+      "distention_of_abdomen"
+    ]
+  },
+  {
+    "id": "history_of_alcohol_consumption",
+    "label": "History Of Alcohol Consumption",
+    "normalized": "history of alcohol consumption",
+    "aliases": [
+      "history of alcohol consumption",
+      "history_of_alcohol_consumption"
+    ]
+  },
+  {
+    "id": "fluid_overload.1",
+    "label": "Fluid Overload.1",
+    "normalized": "fluid overload.1",
+    "aliases": [
+      "fluid overload.1",
+      "fluid_overload.1"
+    ]
+  },
+  {
+    "id": "blood_in_sputum",
+    "label": "Blood In Sputum",
+    "normalized": "blood in sputum",
+    "aliases": [
+      "blood in sputum",
+      "blood_in_sputum"
+    ]
+  },
+  {
+    "id": "prominent_veins_on_calf",
+    "label": "Prominent Veins On Calf",
+    "normalized": "prominent veins on calf",
+    "aliases": [
+      "prominent veins on calf",
+      "prominent_veins_on_calf"
+    ]
+  },
+  {
+    "id": "palpitations",
+    "label": "Palpitations",
+    "normalized": "palpitations",
+    "aliases": [
+      "palpitations"
+    ]
+  },
+  {
+    "id": "painful_walking",
+    "label": "Painful Walking",
+    "normalized": "painful walking",
+    "aliases": [
+      "painful_walking",
+      "painful walking"
+    ]
+  },
+  {
+    "id": "pus_filled_pimples",
+    "label": "Pus Filled Pimples",
+    "normalized": "pus filled pimples",
+    "aliases": [
+      "pus filled pimples",
+      "pus_filled_pimples"
+    ]
+  },
+  {
+    "id": "blackheads",
+    "label": "Blackheads",
+    "normalized": "blackheads",
+    "aliases": [
+      "blackheads"
+    ]
+  },
+  {
+    "id": "scurring",
+    "label": "Scurring",
+    "normalized": "scurring",
+    "aliases": [
+      "scurring"
+    ]
+  },
+  {
+    "id": "skin_peeling",
+    "label": "Skin Peeling",
+    "normalized": "skin peeling",
+    "aliases": [
+      "skin peeling",
+      "skin_peeling"
+    ]
+  },
+  {
+    "id": "silver_like_dusting",
+    "label": "Silver Like Dusting",
+    "normalized": "silver like dusting",
+    "aliases": [
+      "silver like dusting",
+      "silver_like_dusting"
+    ]
+  },
+  {
+    "id": "small_dents_in_nails",
+    "label": "Small Dents In Nails",
+    "normalized": "small dents in nails",
+    "aliases": [
+      "small dents in nails",
+      "small_dents_in_nails"
+    ]
+  },
+  {
+    "id": "inflammatory_nails",
+    "label": "Inflammatory Nails",
+    "normalized": "inflammatory nails",
+    "aliases": [
+      "inflammatory_nails",
+      "inflammatory nails"
+    ]
+  },
+  {
+    "id": "blister",
+    "label": "Blister",
+    "normalized": "blister",
+    "aliases": [
+      "blister"
+    ]
+  },
+  {
+    "id": "red_sore_around_nose",
+    "label": "Red Sore Around Nose",
+    "normalized": "red sore around nose",
+    "aliases": [
+      "red sore around nose",
+      "red_sore_around_nose"
+    ]
+  },
+  {
+    "id": "yellow_crust_ooze",
+    "label": "Yellow Crust Ooze",
+    "normalized": "yellow crust ooze",
+    "aliases": [
+      "yellow crust ooze",
+      "yellow_crust_ooze"
+    ]
+  }
+]
